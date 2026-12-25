@@ -30,7 +30,7 @@ const Cart = () => (
                   className="remove-all-btn"
                   onClick={onClickRemoveAllBtn}
                 >
-                  Remove All
+                  Remove All The Item
                 </button>
                 <CartListView />
                 <CartSummary />
