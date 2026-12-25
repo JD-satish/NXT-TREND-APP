@@ -24,7 +24,7 @@ const Cart = () => (
               <EmptyCartView />
             ) : (
               <div className="cart-content-container">
-                <h1 className="cart-heading">My Cart</h1>
+                <h1 className="cart-heading">My Cart Only</h1>
                 <button
                   type="button"
                   className="remove-all-btn"
